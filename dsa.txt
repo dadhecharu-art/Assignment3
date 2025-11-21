@@ -1,0 +1,11 @@
+# DSA Questions
+What is the time complexity of linear search?|O(1)|O(n)|O(log n)|O(n log n)|b
+Which data structure follows FIFO order?|Stack|Queue|Tree|Graph|b
+Which of the following is a linear data structure?|Array|Tree|Graph|Hash table|a
+Which operation is not possible in a queue?|Insertion at rear|Deletion from front|Insertion at front|Traversal|c
+Which of the following uses LIFO principle?|Queue|Stack|Tree|Heap|b
+Which sorting algorithm is the fastest in average case?|Bubble Sort|Selection Sort|Merge Sort|Insertion Sort|c
+Which data structure is used in recursion?|Queue|Stack|Array|Graph|b
+Which of the following is not a type of linked list?|Singly linked list|Doubly linked list|Circular linked list|Quadratic linked list|d
+Which of these is not an application of stack?|Parenthesis checking|Expression evaluation|Job scheduling|Undo operation|c
+Which traversal of binary tree is used to get sorted order?|Preorder|Inorder|Postorder|Level order|b

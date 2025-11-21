@@ -1,0 +1,10 @@
+Which keyword is used to define a function in Python?|fun|define|def|function|c
+Which of the following is used to take input from the user in Python?|get()|input()|scan()|read()|b
+What is the correct file extension for Python files?|.pt|.py|.pyt|.python|b
+Which data type is used to store True or False values?|int|bool|float|str|b
+What will be the output of print(2**3)?|6|8|9|5|b
+Which symbol is used to start a comment in Python?|//|--|#|/*|c
+Which of the following is a mutable data type in Python?|tuple|string|list|int|c
+What will be the output of print(type([]))?|<class 'list'>|<class 'tuple'>|<class 'set'>|<class 'dict'>|a
+Which of the following is not a Python keyword?|elif|lambda|print|with|c
+What is the output of print(10//3)?|3|3.33|4|Error|a

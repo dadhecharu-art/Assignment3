@@ -1,0 +1,10 @@
+Which of the following is used to store data permanently?|RAM|Cache|Hard Disk|Register|c
+Which of the following is a database model?|Hierarchical|Network|Relational|All of these|d
+In RDBMS, data is stored in the form of?|Tables|Files|Arrays|Graphs|a
+Which of the following is not a type of SQL statement?|DDL|DML|HTML|DCL|c
+Which command is used to remove all records from a table in SQL?|DELETE|DROP|TRUNCATE|REMOVE|c
+Which SQL keyword is used to retrieve data from a database?|EXTRACT|GET|SELECT|SHOW|c
+Which of the following uniquely identifies a record in a table?|Foreign Key|Primary Key|Candidate Key|Alternate Key|b
+Which SQL clause is used to filter records?|WHERE|ORDER BY|GROUP BY|FROM|a
+Which of the following is not a DDL command?|CREATE|ALTER|UPDATE|DROP|c
+Which normal form removes partial dependency?|1NF|2NF|3NF|BCNF|b
